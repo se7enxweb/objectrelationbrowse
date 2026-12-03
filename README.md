@@ -26,3 +26,5 @@ We needed a datatype that would:
 
 Original credits go to [Sebastiaan Van der Vliet](https://github.com/fumaggo) 
 who originally designed this extension.
+
+**Official status:** Officially Approved for Exponential 6.
