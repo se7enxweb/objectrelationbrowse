@@ -39,7 +39,7 @@ class objectrelationbrowseInfo
     {
         return array(
             'Name' => "objectrelationbrowse",
-            'Version' => "3.1",
+            'Version' => "3.2",
             'Official status' => "Approved",
             'Copyright' => "Copyright (c) 2008 Contactivity B.V.",
             'Info_url' => "http://www.contactivity.com",
